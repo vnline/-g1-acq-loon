@@ -8,7 +8,7 @@
 AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 
 [Script]
-http-response ^https:\/\/one\.google\.com\/ai\? script-path=https://cdn.jsdelivr.net/gh/你的用户名/g1-acq-loon@main/g1-acq.js, requires-body=true, timeout=10, tag=g1-acq
+http-response ^https:\/\/one\.google\.com\/ai\? script-path=https://cdn.jsdelivr.net/gh/vnline/-g1-acq-loon@main/g1-acq.js, requires-body=true, timeout=10, tag=g1-acq
 
 [MITM]
 hostname = one.google.com

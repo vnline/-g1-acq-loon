@@ -1,0 +1,14 @@
+#!name=G1 ACQ Latest (v7.16)
+#!desc=同步原项目 v7.16.0 最新映射：2TB/Pro → 12个月90p；20TB/30TB 优先响应内优惠档，否则使用最新土区 Google One 编号 com.google.one.20tb.m / com.google.one.30tb.m
+#!author=社区适配 (基于 ASIjacket + crhywun v7.16.0)
+#!homepage=https://gitlab.com/crhywun/g1-acq
+#!system=ios
+
+[Rule]
+AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT
+
+[Script]
+http-response ^https:\/\/one\.google\.com\/ai\? script-path=https://cdn.jsdelivr.net/gh/你的用户名/g1-acq-loon@main/g1-acq.js, requires-body=true, timeout=10, tag=g1-acq
+
+[MITM]
+hostname = one.google.com
